@@ -1,0 +1,31 @@
+# Python / Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing / Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local environment & secrets
+.env
+.env.*
+!.env.example
+
+# Runtime logs & local voice samples
+logs/
+voices/*
+!voices/.gitkeep
+
+# Local editor / agent / OS artifacts
+.claude/
+.playwright-mcp/
+.DS_Store
+*.swp
+*.swo
